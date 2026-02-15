@@ -5,8 +5,6 @@
 
 ### <div align="center">My name is Talha Shakeel, Im into Machine Learning | Deep Learning | Computer-vision stuffs 🚀</div>  
   
-
-- 🔭 I want to make saxi stuffs   
   
 
 - 🌱 I’m currently learning and working on Image Processing and Deep Learning projects 
