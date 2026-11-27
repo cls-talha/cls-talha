@@ -11,17 +11,32 @@ Building practical AI systems from experiments to deployment
 
 </div>
 
-## About me
+## 💻 At the desk
 
 I’m interested in the engineering that makes AI useful beyond a notebook. My work and learning span model fine-tuning, computer vision, hybrid RAG, and multimodal systems, with a focus on cost-aware optimization, low-latency inference, and deployment across cloud, servers, and serverless environments.
 
-| **Build** | **Optimize** | **Deploy** |
-| --- | --- | --- |
-| Fine-tuned and multimodal AI systems | Inference cost, latency, and resource use | Cloud, servers, and serverless |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🧠 Build</h3>
+      <p>Fine-tune models, explore multimodal AI, and develop hybrid RAG systems.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚡ Optimize</h3>
+      <p>Improve inference cost, latency, and resource use for practical serving.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>☁️ Deploy</h3>
+      <p>Take AI systems to cloud platforms, dedicated servers, and serverless environments.</p>
+    </td>
+  </tr>
+</table>
 
-Away from the keyboard, I like trying unfamiliar ideas, growing mushrooms part-time, and collecting old coins. I enjoy both the patience of cultivation and the history behind every coin.
+## 🌱 Beyond the desk
 
-## 💻 Tech Stack
+I like trying unfamiliar ideas, growing mushrooms part-time, and collecting old coins. I enjoy both the patience of cultivation and the history behind every coin.
+
+## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB)
 ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=00599C)
@@ -56,9 +71,13 @@ Away from the keyboard, I like trying unfamiliar ideas, growing mushrooms part-t
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=cls-talha&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=cls-talha&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=cls-talha&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
+  <img width="100%" src="https://github-readme-stats.shion.dev/api?username=cls-talha&theme=dark&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub statistics" />
+  <br/><br/>
+  <img width="100%" src="https://streak-stats.demolab.com/?user=cls-talha&theme=dark&hide_border=true" alt="GitHub contribution streak" />
+  <br/><br/>
+  <img width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=cls-talha&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Most used programming languages" />
+</div>
 
 ---
 
