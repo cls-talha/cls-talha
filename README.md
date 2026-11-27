@@ -1,106 +1,69 @@
 <div align="center">
-<img src="https://gifdb.com/images/file/funny-tabby-cat-wave-4o9i6m1j4p4w0433.gif" align="center" style="width: 150%" />
-</div>  
-  
 
-### <div align="center">My name is Talha Shakeel, Im into Machine Learning | Deep Learning | Computer-vision stuffs 🚀</div>  
-  
-  
+# Talha Shakeel
 
-- 🌱 I’m currently learning and working on Image Processing and Deep Learning projects 
-  
+### AI Engineer · Fine-tuning · Multimodal AI · Production Inference
 
-- ❓ Ask me about anything related to my field  
-  
+Building practical AI systems from experiments to deployment
 
-- ⚡ "BTW, I use ARCH"
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=githubpages&logoColor=79C0FF)](https://cls-talha.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/iztalha)
 
-  
-
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Language  
-<div align="center">  
-<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" /></a>  
-<a href="https://www.r-project.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/r.svg" alt="R" height="50" /></a>  
 </div>
 
-</td><td valign="top" width="33%">
+## About me
 
+I’m interested in the engineering that makes AI useful beyond a notebook. My work and learning span model fine-tuning, computer vision, hybrid RAG, and multimodal systems, with a focus on cost-aware optimization, low-latency inference, and deployment across cloud, servers, and serverless environments.
 
+| **Build** | **Optimize** | **Deploy** |
+| --- | --- | --- |
+| Fine-tuned and multimodal AI systems | Inference cost, latency, and resource use | Cloud, servers, and serverless |
 
-### Libraries  
-<div align="center">  
-<a href="https://pytorch.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/pytorch-icon.svg" alt="pytorch" height="50" /></a>  
-<a href="https://opencv.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/opencv-icon.svg" alt="OpenCV" height="50" /></a>  
-<a href="https://keras.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/keras.png" alt="Keras" height="50" /></a>  
-<a href="https://www.latex-project.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/latex.png" alt="LaTeX" height="50" /></a>  
-</div>
+Away from the keyboard, I like trying unfamiliar ideas, growing mushrooms part-time, and collecting old coins. I enjoy both the patience of cultivation and the history behind every coin.
 
-</td><td valign="top" width="33%">
+## 💻 Tech Stack
 
+![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB)
+![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![C](https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![R](https://img.shields.io/badge/R-161b22?style=for-the-badge&logo=r&logoColor=276DC3)
+![JAX](https://img.shields.io/badge/JAX-161b22?style=for-the-badge&logo=google&logoColor=4285F4)
+![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![NumPy](https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&logo=numpy&logoColor=013243)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-161b22?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![Transformers](https://img.shields.io/badge/Transformers-161b22?style=for-the-badge&logoColor=FFD21E)
+![PEFT](https://img.shields.io/badge/PEFT-161b22?style=for-the-badge&logoColor=79C0FF)
+![Unsloth](https://img.shields.io/badge/Unsloth-161b22?style=for-the-badge&logoColor=7C3AED)
+![Keras](https://img.shields.io/badge/Keras-161b22?style=for-the-badge&logo=keras&logoColor=D00000)
+![OpenCV](https://img.shields.io/badge/OpenCV-161b22?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![MLflow](https://img.shields.io/badge/MLflow-161b22?style=for-the-badge&logo=mlflow&logoColor=0194E2)
+![Hybrid RAG](https://img.shields.io/badge/Hybrid%20RAG-161b22?style=for-the-badge&logoColor=79C0FF)
+![LangChain](https://img.shields.io/badge/LangChain-161b22?style=for-the-badge&logo=chainlink&logoColor=1C3C3C)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-161b22?style=for-the-badge&logoColor=8B5CF6)
+![vLLM](https://img.shields.io/badge/vLLM-161b22?style=for-the-badge&logoColor=34D399)
+![Ollama](https://img.shields.io/badge/Ollama-161b22?style=for-the-badge&logoColor=FFFFFF)
+![ONNX](https://img.shields.io/badge/ONNX-161b22?style=for-the-badge&logo=onnx&logoColor=005CED)
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=009688)
+![AWS](https://img.shields.io/badge/AWS-161b22?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-161b22?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
+![RunPod](https://img.shields.io/badge/RunPod-161b22?style=for-the-badge&logoColor=7B61FF)
+![Azure](https://img.shields.io/badge/Azure-161b22?style=for-the-badge&logo=microsoftazure&logoColor=0078D4)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-161b22?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![Linux](https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624)
 
+## 📊 GitHub Stats
 
-### Tools  
-<div align="center">  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.raspberrypi.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/raspberrypi.png" alt="Raspberry Pi" height="50" /></a>  
-<a href="https://www.chaijs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/chai.png" alt="Chai" height="50" /></a>  
-</div>
+![](https://github-readme-stats.shion.dev/api?username=cls-talha&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=cls-talha&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=cls-talha&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-</td></tr></table>  
-
-<br/>  
-
-
-## Connect with me  
-<div align="center">
-<a href="https://github.com/cls-talha" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/talha_inside" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/iztalha" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cls-talha&hide_border=true&layout=compact" align="center" /></div>  
-
-<br/>  
-  
-  
-
-<br/>  
-
-  
-
-<br/>  
+---
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=cls-talha&&style=flat-square" align="center" />
-</div>  
-  
+  <img src="https://komarev.com/ghpvc/?username=cls-talha&&style=flat-square" alt="Profile views" />
+</div>
 
-<br/>  
-
-
-<br />
-
-----
+<!-- Created with GPRM: https://gprm.itsvg.in -->
